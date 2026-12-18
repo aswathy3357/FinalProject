@@ -1,0 +1,19 @@
+[{
+     "TCID":"001",
+     "newusername":"AswathyDarshan55",
+     "newpassword":"123456",
+     "validuname" : "AswathyDarshan55",
+     "invaliduname":"aswathysmdhjshd",
+     "validpwd" : "123456",
+     "invalidpwd":"876",
+     "myProduct": "HTC One M9",
+     "phoneProduct":"Nokia lumia 1520",
+     "monitorProduct":"Apple monitor 24",
+     "name":"AswathyP",
+     "country":"India",
+     "city":"Cochin",
+     "card":"345456787043",
+     "month":"December",
+     "year":"2026"
+}
+]
