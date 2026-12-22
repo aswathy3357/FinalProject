@@ -237,7 +237,7 @@ await responsePromise
 // Count products dynamically
 const productCount = await this.productCard.count()
 
-console.log("Number of phone products:", productCount)
+console.log("Number of monitor products:", productCount)
 
 //add product to cart
 
