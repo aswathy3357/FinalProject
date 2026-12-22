@@ -10,7 +10,7 @@ test('Sign Up Success', async ({page})=>{
     await signupLink.click();
 
     const usernameField = page.locator('#sign-username')
-    await usernameField.fill("aswathydarshan57");
+    await usernameField.fill("aswathydarshan66");
 
     const passwordField = page.locator('#sign-password')
     await passwordField.fill("123");

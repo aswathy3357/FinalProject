@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "testrun": "npx playwright test",
+    "headed": "npx playwright test --headed"
   },
   "keywords": [],
   "type": "module",

@@ -9,7 +9,7 @@ Scenario Outline: Signup with new username and new password
 
     Examples:
         |username|password|
-        |Darshan3|123|
+        |Darshan6|123|
 
 Scenario Outline: Signup window closed
     When sign up window with new "<username>" and new "<password>" is closed
