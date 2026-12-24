@@ -20,7 +20,8 @@ export class SignupPage{
 
     await this.signupLink.click();
 
-    await this.usernameField.fill(newUsername);
+    //await this.usernameField.fill(newUsername);
+    await this.usernameField.fill(`${newUsername}${Date.now()}`);
     await this.passwordField.fill(newPassword);
 
     const dialogPromise = this.page.waitForEvent('dialog');

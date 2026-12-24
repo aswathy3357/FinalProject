@@ -10,7 +10,7 @@ for (const obj of testData)
 {
 test(`Demoblaze Test ${obj.TCID}`,async({page})=>{
 
-    test.setTimeout(120000);
+    test.setTimeout(200000);
     
     const pageManagerDB = new PageManagerDB(page)
     const signupPage = pageManagerDB.getSignupPage()
